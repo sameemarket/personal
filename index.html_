@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samee Market builds, customizes, and supports applications for businesses.">
+    <title>Sa-Mee Market</title>
+    <style>
+        :root {
+            --ink: #17211d;
+            --muted: #65716b;
+            --green: #176b4a;
+            --light-green: #eaf4ed;
+            --cream: #f8f8f3;
+            --white: #fff;
+            --line: #e5e9e4;
+            --radius: 18px;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 88px;
+        }
+
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: var(--white);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1120px, calc(100% - 40px));
+            margin: auto;
+        }
+
+        header {
+            position: sticky;
+            z-index: 10;
+            top: 0;
+            background: rgba(255, 255, 255, .96);
+            border-bottom: 1px solid var(--line);
+            backdrop-filter: blur(12px);
+        }
+
+        .nav-wrap {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            font-size: 1.35rem;
+            font-weight: 800;
+            letter-spacing: -.5px;
+        }
+
+        .brand span {
+            color: var(--green);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: #46534c;
+            font-size: .94rem;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--green);
+        }
+
+        .button {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px 19px;
+            border: 1px solid var(--green);
+            border-radius: 999px;
+            background: var(--green);
+            color: var(--white);
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform .2s, background .2s;
+        }
+
+        .button:hover {
+            background: #10543a;
+            transform: translateY(-2px);
+        }
+
+        .button.outline {
+            color: var(--green);
+            background: transparent;
+        }
+
+        .button.outline:hover {
+            color: white;
+            background: var(--green);
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: none;
+            color: var(--ink);
+            font-size: 1.6rem;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 82px 0;
+        }
+
+        .hero {
+            padding: 96px 0 88px;
+            background: var(--cream);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--green);
+            font-size: .78rem;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+        }
+
+        h1,
+        h2,
+        h3 {
+            line-height: 1.15;
+        }
+
+        h1 {
+            max-width: 700px;
+            margin: 0 0 20px;
+            font-size: clamp(2.7rem, 6vw, 4.7rem);
+            letter-spacing: -3px;
+        }
+
+        h2 {
+            margin: 0 0 14px;
+            font-size: clamp(2rem, 4vw, 3rem);
+            letter-spacing: -1.5px;
+        }
+
+        .lead {
+            max-width: 620px;
+            color: var(--muted);
+            font-size: 1.12rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 28px;
+        }
+
+        .hero-card {
+            padding: 30px;
+            border: 1px solid #dce8dd;
+            border-radius: 26px;
+            background: var(--white);
+            box-shadow: 0 22px 60px rgba(30, 67, 48, .08);
+        }
+
+        .hero-card .icon {
+            font-size: 2.2rem;
+        }
+
+        .hero-card h3 {
+            margin: 15px 0 8px;
+            font-size: 1.4rem;
+        }
+
+        .hero-card p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .mini-list {
+            display: grid;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .mini-list div {
+            padding: 12px 14px;
+            border-radius: 12px;
+            background: var(--light-green);
+        }
+
+        .section-heading {
+            max-width: 650px;
+            margin-bottom: 34px;
+        }
+
+        .section-heading>p:last-child {
+            color: var(--muted);
+        }
+
+        .service-grid,
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .service-card,
+        .process-card {
+            padding: 25px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: white;
+        }
+
+        .service-card .icon {
+            font-size: 1.8rem;
+        }
+
+        .service-card h3,
+        .process-card h3 {
+            margin: 14px 0 8px;
+        }
+
+        .service-card p,
+        .process-card p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .about {
+            background: var(--cream);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .check-list {
+            display: grid;
+            gap: 12px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .check-list li::before {
+            content: "✓";
+            margin-right: 10px;
+            color: var(--green);
+            font-weight: 800;
+        }
+
+        .contact-box {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 28px;
+            padding: 38px;
+            border-radius: 24px;
+            background: var(--light-green);
+        }
+
+        .contact-box p {
+            max-width: 600px;
+            margin-bottom: 0;
+            color: var(--muted);
+        }
+
+        footer {
+            padding: 26px 0;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: .9rem;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 760px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 76px;
+                left: 0;
+                right: 0;
+                padding: 20px;
+                border-bottom: 1px solid var(--line);
+                background: white;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 17px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links .button {
+                text-align: center;
+            }
+
+            .hero-grid,
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 34px;
+            }
+
+            .hero {
+                padding-top: 65px;
+            }
+
+            .service-grid,
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-box {
+                align-items: flex-start;
+                flex-direction: column;
+                padding: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <a class="brand" href="#home">Sa-Mee <span>Market</span></a>
+            <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#process">How it works</a>
+                <a class="button" href="#contact">Contact us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Custom application services</p>
+                    <h1>Applications that work the way your business works.</h1>
+                    <p class="lead">Samee Market helps businesses customize, improve, and support applications—so
+                        everyday work gets simpler and more efficient.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="#contact">Discuss your project</a>
+                        <a class="button outline" href="#services">Explore services</a>
+                    </div>
+                </div>
+                <aside class="hero-card">
+                    <div class="icon" aria-hidden="true">⚙️</div>
+                    <h3>Built around your needs</h3>
+                    <p>Practical application solutions shaped around your workflows, your team, and your goals.</p>
+                    <div class="mini-list">
+                        <div>✓ Application customization</div>
+                        <div>✓ Workflow improvements</div>
+                        <div>✓ Ongoing support</div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">What we do</p>
+                    <h2>Services for better business applications</h2>
+                    <p>From tailoring an existing application to helping maintain it, get support that fits your
+                        requirements.</p>
+                </div>
+                <div class="service-grid">
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">🧩</div>
+                        <h3>Application customization</h3>
+                        <p>Adapt application features, settings, and user experiences to better suit your business
+                            processes.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">🔄</div>
+                        <h3>Workflow automation</h3>
+                        <p>Reduce repetitive tasks and improve how information moves through your team's workflows.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">🔗</div>
+                        <h3>Integration support</h3>
+                        <p>Connect the tools your business uses and make routine data sharing more straightforward.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">🎨</div>
+                        <h3>Interface improvements</h3>
+                        <p>Make application screens clearer and easier for your customers and employees to use.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">🛠️</div>
+                        <h3>Maintenance and updates</h3>
+                        <p>Keep applications up to date with practical troubleshooting and ongoing improvement.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="icon" aria-hidden="true">💬</div>
+                        <h3>Consultation</h3>
+                        <p>Get help assessing your current setup and planning the right next steps for your business.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">About Samee Market</p>
+                    <h2>Technology support with your business in mind.</h2>
+                </div>
+                <div>
+                    <p class="lead">We help businesses get more from the applications they rely on. Our focus is on
+                        useful, clear solutions—not unnecessary complexity.</p>
+                    <ul class="check-list">
+                        <li>Solutions tailored to your requirements</li>
+                        <li>Clear communication throughout the project</li>
+                        <li>Support focused on practical outcomes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="process">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">How it works</p>
+                    <h2>A straightforward process</h2>
+                    <p>Start with a conversation, then move forward with a clear plan.</p>
+                </div>
+                <div class="process-grid">
+                    <article class="process-card">
+                        <p class="eyebrow">01 · Discover</p>
+                        <h3>Tell us what you need</h3>
+                        <p>We learn about your business, current applications, and the challenges you want to solve.</p>
+                    </article>
+                    <article class="process-card">
+                        <p class="eyebrow">02 · Plan</p>
+                        <h3>Agree on a solution</h3>
+                        <p>We outline a practical approach, project scope, and next steps for your requirements.</p>
+                    </article>
+                    <article class="process-card">
+                        <p class="eyebrow">03 · Deliver</p>
+                        <h3>Make it work better</h3>
+                        <p>We implement the agreed changes and can discuss ongoing support as needed.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <div>
+                        <p class="eyebrow">Get in touch</p>
+                        <h2>Have an application project in mind?</h2>
+                        <p>Tell us what you’re looking to improve, and let’s discuss how Samee Market can help.</p>
+                    </div>
+                    <a class="button" href="mailto:info@sameemarket.com?subject=Application%20services%20inquiry">Email
+                        Sa-Mee Market</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <span>© <span id="year"></span> Samee Market. All rights reserved.</span>
+            <a href="https://sameemarket.com">sameemarket.com</a>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('open');
+            menuToggle.setAttribute('aria-expanded', isOpen);
+            menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const authDialog = document.getElementById('auth-dialog');
+        const authTitle = document.getElementById('auth-title');
+        const loginForm = document.getElementById('login-form');
+        const registerForm = document.getElementById('register-form');
+        const authMessage = document.getElementById('auth-message');
+
+        function showAuth(mode) {
+            const registering = mode === 'register';
+            authTitle.textContent = registering ? 'Create an account' : 'Log in';
+            loginForm.hidden = registering;
+            registerForm.hidden = !registering;
+            authMessage.textContent = '';
+            authDialog.showModal();
+        }
+
+        document.querySelectorAll('.auth-trigger').forEach(button => {
+            button.addEventListener('click', () => showAuth(button.dataset.auth));
+        });
+
+        document.getElementById('auth-close').addEventListener('click', () => authDialog.close());
+
+        [loginForm, registerForm].forEach(form => {
+            form.addEventListener('submit', event => {
+                event.preventDefault();
+                authMessage.textContent =
+                    'This form is a demo. Connect a secure authentication service to enable accounts.';
+            });
+        });
+    </script>
+</body>
+
+</html>
