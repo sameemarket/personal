@@ -1,0 +1,104 @@
+[15-Nov-2026 09:17:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /var/softaculous/sitepad/editor/site-inc/sitepad_functions.php on line 627
+[15-Nov-2026 09:17:18 UTC] PHP Warning:  Undefined variable $error in /var/softaculous/sitepad/editor/site-admin/themes_setup.php on line 173
+[15-Nov-2026 09:17:33 UTC] PHP Warning:  Undefined variable $error in /var/softaculous/sitepad/editor/site-admin/themes_setup.php on line 173
+[15-Nov-2026 09:17:49 UTC] PHP Warning:  Undefined array key "server_license" in /var/softaculous/sitepad/editor/site-inc/sitepad_functions2.php on line 779
+[15-Nov-2026 09:17:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /var/softaculous/sitepad/editor/site-inc/sitepad_functions2.php on line 779
+[15-Nov-2026 09:17:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /var/softaculous/sitepad/editor/site-inc/sitepad_functions.php on line 627
+[15-Nov-2026 09:17:51 UTC] PHP Warning:  Undefined variable $error in /var/softaculous/sitepad/editor/site-admin/setup.php on line 244
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:16 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:17 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:17 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:17 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:17 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:17 UTC] PHP Warning:  Undefined variable $parent_post_id in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/functions.php on line 2961
+[15-Nov-2026 09:19:39 UTC] PHP Fatal error:  Uncaught TypeError: closedir(): Argument #1 ($dir_handle) must be of type resource or null, bool given in /var/softaculous/sitepad/editor/site-admin/includes/file.php:168
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/includes/file.php(168): closedir()
+#1 /var/softaculous/sitepad/editor/site-inc/functions.php(6901): list_files()
+#2 /var/softaculous/sitepad/editor/site-inc/class-wp-hook.php(286): wp_privacy_delete_old_export_files()
+#3 /var/softaculous/sitepad/editor/site-inc/class-wp-hook.php(310): WP_Hook->apply_filters()
+#4 /var/softaculous/sitepad/editor/site-inc/plugin.php(531): WP_Hook->do_action()
+#5 /var/softaculous/sitepad/editor/cron.php(133): do_action_ref_array()
+#6 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#7 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#8 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/includes/file.php on line 168
+[15-Nov-2026 09:19:39 UTC] PHP Warning:  Attempt to read property "post_status" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 767
+[15-Nov-2026 09:19:39 UTC] PHP Warning:  Attempt to read property "post_date" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 779
+[15-Nov-2026 09:20:32 UTC] PHP Warning:  Attempt to read property "post_status" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 767
+[15-Nov-2026 09:20:32 UTC] PHP Warning:  Attempt to read property "post_date" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 779
+[15-Nov-2026 09:20:39 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:20:39 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:20:58 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:20:58 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:07 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:07 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:12 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:12 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:23 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/themes.php on line 632
+[15-Nov-2026 09:21:23 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/themes.php:632
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/themes.php(632): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/themes.php on line 632
+[15-Nov-2026 09:21:26 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/themes.php on line 632
+[15-Nov-2026 09:21:26 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/themes.php:632
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/themes.php(632): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/themes.php on line 632
+[15-Nov-2026 09:21:40 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:21:40 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:22:28 UTC] PHP Warning:  Attempt to read property "post_status" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 767
+[15-Nov-2026 09:22:28 UTC] PHP Warning:  Attempt to read property "post_date" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 779
+[15-Nov-2026 09:22:31 UTC] PHP Warning:  Undefined variable $current_theme_actions in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:22:31 UTC] PHP Fatal error:  Uncaught TypeError: implode(): Argument #1 ($array) must be of type array, string given in /var/softaculous/sitepad/editor/site-admin/index.php:391
+Stack trace:
+#0 /var/softaculous/sitepad/editor/site-admin/index.php(391): implode()
+#1 /var/softaculous/sitepad/editor/site-inc/bootstrap.php(86): include_once('/var/softaculou...')
+#2 /home/samee/public_html/index.php(28): include_once('/var/softaculou...')
+#3 {main}
+  thrown in /var/softaculous/sitepad/editor/site-admin/index.php on line 391
+[15-Nov-2026 09:22:34 UTC] PHP Warning:  Attempt to read property "post_status" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 767
+[15-Nov-2026 09:22:34 UTC] PHP Warning:  Attempt to read property "post_date" on null in /var/softaculous/sitepad/editor/site-admin/includes/template.php on line 779
+[15-Nov-2026 09:22:42 UTC] PHP Warning:  Undefined array key "innerBlocks" in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/shortcode_functions.php on line 40
+[15-Nov-2026 09:22:42 UTC] PHP Warning:  Undefined array key "innerContent" in /var/softaculous/sitepad/editor/site-data/plugins/pagelayer/main/shortcode_functions.php on line 41

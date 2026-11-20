@@ -1,0 +1,40 @@
+[20-Nov-2026 01:50:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/users.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/users.php on line 9
+[20-Nov-2026 02:02:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/models.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/models.php on line 11
+[20-Nov-2026 02:26:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/locations.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/locations.php on line 8
+[20-Nov-2026 02:56:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/licenses.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/licenses.php on line 10
+[20-Nov-2026 03:26:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/kits.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/kits.php on line 11
+[20-Nov-2026 03:56:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/hardware.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/hardware.php on line 23
+[20-Nov-2026 04:26:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/fields.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/fields.php on line 12
+[20-Nov-2026 04:56:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/consumables.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/consumables.php on line 9
+[20-Nov-2026 05:26:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/components.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/components.php on line 10
+[20-Nov-2026 05:36:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/samee/public_html/routes/web/accessories.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/routes/web/accessories.php on line 12
