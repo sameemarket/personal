@@ -1,0 +1,72 @@
+[25-Nov-2026 09:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/SendUpcomingAuditMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/SendUpcomingAuditMail.php on line 12
+[25-Nov-2026 10:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/ExpiringLicenseMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/ExpiringLicenseMail.php on line 12
+[25-Nov-2026 10:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/ExpiringAssetsMail.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/ExpiringAssetsMail.php on line 12
+[25-Nov-2026 11:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutLicenseMail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutLicenseMail.php on line 16
+[25-Nov-2026 11:36:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutConsumableMail.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutConsumableMail.php on line 15
+[25-Nov-2026 12:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutComponentMail.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutComponentMail.php on line 15
+[25-Nov-2026 12:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutAssetMail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutAssetMail.php on line 17
+[25-Nov-2026 13:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutAccessoryMail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutAccessoryMail.php on line 17
+[25-Nov-2026 13:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckoutAcceptanceResponseMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckoutAcceptanceResponseMail.php on line 13
+[25-Nov-2026 14:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckinLicenseMail.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckinLicenseMail.php on line 15
+[25-Nov-2026 14:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckinComponentMail.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckinComponentMail.php on line 15
+[25-Nov-2026 15:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckinAssetMail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckinAssetMail.php on line 16
+[25-Nov-2026 15:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/CheckinAccessoryMail.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/CheckinAccessoryMail.php on line 15
+[25-Nov-2026 16:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/BulkDeleteReportMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/BulkDeleteReportMail.php on line 13
+[25-Nov-2026 16:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/samee/public_html/app/Mail/BulkAssetCheckoutMail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/BulkAssetCheckoutMail.php on line 17
+[25-Nov-2026 17:06:18 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\Extension\ExtensionInterface" not found in /home/samee/public_html/app/Mail/BlockImagesMarkdownExtension.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/BlockImagesMarkdownExtension.php on line 33
+[25-Nov-2026 17:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Mail\Mailable" not found in /home/samee/public_html/app/Mail/BaseMailable.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/BaseMailable.php on line 8
+[25-Nov-2026 18:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Mail\BaseMailable" not found in /home/samee/public_html/app/Mail/AcceptanceReRequestMail.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Mail/AcceptanceReRequestMail.php on line 13

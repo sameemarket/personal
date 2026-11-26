@@ -1,0 +1,104 @@
+[21-Nov-2026 01:41:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_path() in /home/samee/public_html/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/view.php on line 17
+[21-Nov-2026 01:44:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/trustedproxy.php:43
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/trustedproxy.php on line 43
+[21-Nov-2026 01:48:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/telescope.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/telescope.php on line 19
+[21-Nov-2026 01:56:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/session.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/session.php on line 27
+[21-Nov-2026 02:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/services.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/services.php on line 28
+[21-Nov-2026 02:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/scim.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/scim.php on line 4
+[21-Nov-2026 03:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/queue.php on line 16
+[21-Nov-2026 04:12:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_path() in /home/samee/public_html/config/pdf.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/pdf.php on line 11
+[21-Nov-2026 04:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/passport.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/passport.php on line 14
+[21-Nov-2026 05:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/oidc.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/oidc.php on line 24
+[21-Nov-2026 05:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/mail.php:48
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/mail.php on line 48
+[21-Nov-2026 06:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/mail-auto-embed.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/mail-auto-embed.php on line 15
+[21-Nov-2026 06:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/logging.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/logging.php on line 23
+[21-Nov-2026 07:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/samee/public_html/config/livewire.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/livewire.php on line 17
+[21-Nov-2026 08:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/importer.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/importer.php on line 27
+[21-Nov-2026 08:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/image.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/image.php on line 26
+[21-Nov-2026 09:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/hashing.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/hashing.php on line 18
+[21-Nov-2026 09:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/google2fa.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/google2fa.php on line 10
+[21-Nov-2026 10:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/filesystems.php on line 16
+[21-Nov-2026 10:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function storage_path() in /home/samee/public_html/config/dompdf.php:45
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/dompdf.php on line 45
+[21-Nov-2026 11:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/debugbar.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/debugbar.php on line 19
+[21-Nov-2026 11:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/database.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/database.php on line 13
+[21-Nov-2026 12:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/cors.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/cors.php on line 18
+[21-Nov-2026 13:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/broadcasting.php on line 18
+[21-Nov-2026 13:42:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/samee/public_html/config/boost.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/boost.php on line 18
+[21-Nov-2026 14:12:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function base_path() in /home/samee/public_html/config/backup.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/config/backup.php on line 24

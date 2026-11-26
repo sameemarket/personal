@@ -1,0 +1,120 @@
+[23-Nov-2026 14:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/UserPresenter.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/UserPresenter.php on line 14
+[23-Nov-2026 14:47:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/UploadedFilesPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/UploadedFilesPresenter.php on line 8
+[23-Nov-2026 15:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/SupplierPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/SupplierPresenter.php on line 8
+[23-Nov-2026 15:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/StatusLabelPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/StatusLabelPresenter.php on line 8
+[23-Nov-2026 17:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/PredefinedKitPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/PredefinedKitPresenter.php on line 8
+[23-Nov-2026 18:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/ManufacturerPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/ManufacturerPresenter.php on line 8
+[23-Nov-2026 18:47:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/MaintenancesPresenter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/MaintenancesPresenter.php on line 10
+[23-Nov-2026 19:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/MaintenanceTypePresenter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/MaintenanceTypePresenter.php on line 5
+[23-Nov-2026 19:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/LocationPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/LocationPresenter.php on line 8
+[23-Nov-2026 20:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/LicenseSeatPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/LicenseSeatPresenter.php on line 8
+[23-Nov-2026 20:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/LicensePresenter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/LicensePresenter.php on line 10
+[23-Nov-2026 21:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/LabelPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/LabelPresenter.php on line 8
+[23-Nov-2026 21:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/HistoryPresenter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/HistoryPresenter.php on line 5
+[23-Nov-2026 22:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/GroupPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/GroupPresenter.php on line 8
+[23-Nov-2026 22:47:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/DepreciationReportPresenter.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/DepreciationReportPresenter.php on line 12
+[23-Nov-2026 23:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/DepreciationPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/DepreciationPresenter.php on line 8
+[23-Nov-2026 23:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/DepartmentPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/DepartmentPresenter.php on line 8
+[24-Nov-2026 00:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CustomFieldsetPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CustomFieldsetPresenter.php on line 8
+[24-Nov-2026 01:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/ConsumablePresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/ConsumablePresenter.php on line 8
+[24-Nov-2026 01:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/ComponentPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/ComponentPresenter.php on line 8
+[24-Nov-2026 02:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CompanyPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CompanyPresenter.php on line 8
+[24-Nov-2026 02:47:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CompanyIntegrationsPresenter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CompanyIntegrationsPresenter.php on line 5
+[24-Nov-2026 03:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CheckoutRequestPresenter.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CheckoutRequestPresenter.php on line 13
+[24-Nov-2026 03:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CheckoutAcceptancePresenter.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CheckoutAcceptancePresenter.php on line 5
+[24-Nov-2026 04:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/CategoryPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/CategoryPresenter.php on line 8
+[24-Nov-2026 04:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/AssetPresenter.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/AssetPresenter.php on line 20
+[24-Nov-2026 05:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/AssetModelPresenter.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/AssetModelPresenter.php on line 12
+[24-Nov-2026 05:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/AssetAuditPresenter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/AssetAuditPresenter.php on line 10
+[24-Nov-2026 06:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/ActionlogPresenter.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/ActionlogPresenter.php on line 10
+[24-Nov-2026 06:47:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Presenters\Presenter" not found in /home/samee/public_html/app/Presenters/AccessoryPresenter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Presenters/AccessoryPresenter.php on line 8

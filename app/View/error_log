@@ -1,0 +1,4 @@
+[23-Nov-2026 05:25:37 UTC] PHP Fatal error:  Uncaught Error: Trait "Illuminate\Support\Traits\Macroable" not found in /home/samee/public_html/app/View/Label.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/View/Label.php on line 22

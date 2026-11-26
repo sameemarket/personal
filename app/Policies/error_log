@@ -1,0 +1,92 @@
+[24-Nov-2026 07:17:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/UserPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/UserPolicy.php on line 7
+[24-Nov-2026 07:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/SupplierPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/SupplierPolicy.php on line 7
+[24-Nov-2026 08:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/StatuslabelPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/StatuslabelPolicy.php on line 5
+[24-Nov-2026 09:17:25 UTC] PHP Fatal error:  Uncaught Error: Trait "Illuminate\Auth\Access\HandlesAuthorization" not found in /home/samee/public_html/app/Policies/SnipePermissionsPolicy.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/SnipePermissionsPolicy.php on line 25
+[24-Nov-2026 09:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/PredefinedKitPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/PredefinedKitPolicy.php on line 5
+[24-Nov-2026 10:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/ManufacturerPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/ManufacturerPolicy.php on line 5
+[24-Nov-2026 10:47:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/MaintenanceTypePolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/MaintenanceTypePolicy.php on line 5
+[24-Nov-2026 11:17:25 UTC] PHP Fatal error:  Uncaught Error: Trait "Illuminate\Auth\Access\HandlesAuthorization" not found in /home/samee/public_html/app/Policies/MaintenancePolicy.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/MaintenancePolicy.php on line 18
+[24-Nov-2026 11:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/LocationPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/LocationPolicy.php on line 7
+[24-Nov-2026 12:17:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\CheckoutablePermissionsPolicy" not found in /home/samee/public_html/app/Policies/LicensePolicy.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/LicensePolicy.php on line 8
+[24-Nov-2026 12:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/DepreciationPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/DepreciationPolicy.php on line 5
+[24-Nov-2026 13:17:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/DepartmentPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/DepartmentPolicy.php on line 7
+[24-Nov-2026 13:47:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/CustomFieldsetPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CustomFieldsetPolicy.php on line 5
+[24-Nov-2026 14:16:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/CustomFieldPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CustomFieldPolicy.php on line 5
+[24-Nov-2026 14:17:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\CheckoutablePermissionsPolicy" not found in /home/samee/public_html/app/Policies/ConsumablePolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/ConsumablePolicy.php on line 7
+[24-Nov-2026 14:17:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\CheckoutablePermissionsPolicy" not found in /home/samee/public_html/app/Policies/ComponentPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/ComponentPolicy.php on line 7
+[24-Nov-2026 14:19:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/CompanyPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CompanyPolicy.php on line 7
+[24-Nov-2026 14:22:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/CheckoutablePermissionsPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CheckoutablePermissionsPolicy.php on line 7
+[24-Nov-2026 14:28:48 UTC] PHP Fatal error:  Uncaught Error: Trait "Illuminate\Auth\Access\HandlesAuthorization" not found in /home/samee/public_html/app/Policies/CheckoutRequestPolicy.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CheckoutRequestPolicy.php on line 24
+[24-Nov-2026 14:41:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/CategoryPolicy.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/CategoryPolicy.php on line 5
+[24-Nov-2026 15:11:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\CheckoutablePermissionsPolicy" not found in /home/samee/public_html/app/Policies/AssetPolicy.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/AssetPolicy.php on line 8
+[24-Nov-2026 15:41:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\SnipePermissionsPolicy" not found in /home/samee/public_html/app/Policies/AssetModelPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/AssetModelPolicy.php on line 7
+[24-Nov-2026 16:11:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Policies\CheckoutablePermissionsPolicy" not found in /home/samee/public_html/app/Policies/AccessoryPolicy.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Policies/AccessoryPolicy.php on line 7

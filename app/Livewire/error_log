@@ -1,0 +1,64 @@
+[25-Nov-2026 18:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/ReportTemplateSelect.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/ReportTemplateSelect.php on line 10
+[25-Nov-2026 19:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/PersonalAccessTokens.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/PersonalAccessTokens.php on line 8
+[25-Nov-2026 19:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/OauthClients.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/OauthClients.php on line 13
+[25-Nov-2026 20:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/NeedsAttention.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/NeedsAttention.php on line 47
+[25-Nov-2026 20:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/LocationScopeCheck.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/LocationScopeCheck.php on line 9
+[25-Nov-2026 21:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/LdapSettings.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/LdapSettings.php on line 26
+[25-Nov-2026 22:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/IntegrationSettingsForm.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/IntegrationSettingsForm.php on line 17
+[25-Nov-2026 22:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/Importer.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/Importer.php on line 27
+[25-Nov-2026 23:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/CustomFieldSetDefaultValuesForModel.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/CustomFieldSetDefaultValuesForModel.php on line 12
+[25-Nov-2026 23:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/CustomFieldEditor.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/CustomFieldEditor.php on line 13
+[26-Nov-2026 00:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/CloneFieldset.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/CloneFieldset.php on line 11
+[26-Nov-2026 00:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/CheckoutTargetPanel.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/CheckoutTargetPanel.php on line 34
+[26-Nov-2026 01:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/CategoryEditForm.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/CategoryEditForm.php on line 9
+[26-Nov-2026 01:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/AssetAdditionalTags.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/AssetAdditionalTags.php on line 20
+[26-Nov-2026 02:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/AlertMenu.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/AlertMenu.php on line 27
+[26-Nov-2026 02:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "Livewire\Component" not found in /home/samee/public_html/app/Livewire/AdminPersonalAccessTokens.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Livewire/AdminPersonalAccessTokens.php on line 12

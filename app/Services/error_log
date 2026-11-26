@@ -1,0 +1,8 @@
+[23-Nov-2026 05:31:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Translation\Translator" not found in /home/samee/public_html/app/Services/SnipeTranslator.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Services/SnipeTranslator.php on line 19
+[23-Nov-2026 05:32:11 UTC] PHP Fatal error:  Uncaught Error: Trait "Illuminate\Foundation\Auth\Access\AuthorizesRequests" not found in /home/samee/public_html/app/Services/PredefinedKitCheckoutService.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Services/PredefinedKitCheckoutService.php on line 24

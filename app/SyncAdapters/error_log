@@ -1,0 +1,4 @@
+[23-Nov-2026 05:27:48 UTC] PHP Fatal error:  Uncaught Error: Trait "App\SyncAdapters\SyncsHostFromRecord" not found in /home/samee/public_html/app/SyncAdapters/SyncAdapter.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/SyncAdapters/SyncAdapter.php on line 44

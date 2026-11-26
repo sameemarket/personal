@@ -1,0 +1,52 @@
+[26-Nov-2026 07:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/UserImporter.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/UserImporter.php on line 22
+[26-Nov-2026 07:36:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/SupplierImporter.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/SupplierImporter.php on line 14
+[26-Nov-2026 08:06:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/ManufacturerImporter.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/ManufacturerImporter.php on line 14
+[26-Nov-2026 08:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/LocationImporter.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/LocationImporter.php on line 14
+[26-Nov-2026 09:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/LicenseImporter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/LicenseImporter.php on line 8
+[26-Nov-2026 09:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\Importer" not found in /home/samee/public_html/app/Importer/ItemImporter.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/ItemImporter.php on line 17
+[26-Nov-2026 10:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/ConsumableImporter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/ConsumableImporter.php on line 9
+[26-Nov-2026 11:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/ComponentImporter.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/ComponentImporter.php on line 8
+[26-Nov-2026 11:36:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/CategoryImporter.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/CategoryImporter.php on line 14
+[26-Nov-2026 12:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/AssetModelImporter.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/AssetModelImporter.php on line 16
+[26-Nov-2026 12:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/AssetImporter.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/AssetImporter.php on line 11
+[26-Nov-2026 13:06:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\Importer" not found in /home/samee/public_html/app/Importer/AssetHistoryImporter.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/AssetHistoryImporter.php on line 12
+[26-Nov-2026 13:36:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Importer\ItemImporter" not found in /home/samee/public_html/app/Importer/AccessoryImporter.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/samee/public_html/app/Importer/AccessoryImporter.php on line 9
